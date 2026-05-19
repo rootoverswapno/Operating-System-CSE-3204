@@ -1,0 +1,2 @@
+[ ] Read bash note
+[ ] Read bash 
